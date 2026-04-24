@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Holy Grail Layout</title>
+    <style>
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        font-family: sans-serif;
+      }
+      #header,
+      #footer {
+        background-color: #222232;
+        color: white;
+        text-align: center;
+        min-height: 60px;
+        padding: 10px;
+      }
+      #container {
+        display: flex;
+        flex: 1;
+      }
+      #main {
+        background-color: lightblue;
+        flex: 1;
+        padding: 20px;
+      }
+      .sidebar {
+        padding: 20px;
+        width: 200px;
+      }
+      .sidebar-left {
+        background-color: lightpink;
+      }
+      .sidebar-right {
+        background-color: lightgray;
+      }
+
+      @media only screen and (max-width: 520px) {
+        #container {
+          flex-direction: column;
+        }
+
+        #main,
+        .sidebar {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header id="header">
+      <h1>Header</h1>
+    </header>
+    <div id="container">
+      <aside class="sidebar sidebar-left">
+        <h3>sidebar left</h3>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae
+          delectus, dolore magni accusamus officiis quibusdam.
+        </p>
+      </aside>
+      <main id="main">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Similique
+        facere et eos harum tenetur explicabo. Aliquid deserunt, facere
+        cupiditate optio illum quis libero. Dolorum, quod.
+      </main>
+      <aside class="sidebar sidebar-right">
+        <h3>sidebar right</h3>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae
+          delectus, dolore magni accusamus officiis quibusdam.
+        </p>
+      </aside>
+    </div>
+    <footer id="footer"><h3>Footer</h3></footer>
+  </body>
+</html>

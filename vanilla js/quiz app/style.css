@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+#root {
+  width: 50%;
+  background-color: antiquewhite;
+  padding: 30px 50px;
+  border-radius: 10px;
+  margin: auto;
+}
+
+h3 {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: 500;
+  margin: 20px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+ul > li {
+  padding: 13px 20px;
+  background-color: darkcyan;
+  border: 2px solid black;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+ul > li > button {
+  background: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  padding: 0;
+  outline: none;
+}
+
+#root > div {
+  display: flex;
+  justify-content: space-between;
+  background-color: aliceblue;
+  border-radius: 10px;
+  padding: 10px 30px;
+  font-size: 1.3rem;
+  /* width: 400px; */
+  margin: 20px;
+}
+
+.nextBtn {
+  padding: 13px 20px;
+  background-color: rgb(101, 103, 231);
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  /* border: 2px solid black; */
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
